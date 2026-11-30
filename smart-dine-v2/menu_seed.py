@@ -1,0 +1,26 @@
+# Demo descriptions, portions and allergens require restaurant verification.
+# Names and prices adapted from the existing call-agent menu.
+ROWS = [
+('Masala Dosa',120,'Breakfast','Crisp fermented rice and lentil crepe with spiced potato filling.',1,'Medium','Rice, lentils, potato','',12,1,1),
+('Plain Dosa',90,'Breakfast','Crisp rice and lentil crepe, served with accompaniments.',1,'Mild','Rice, lentils','',10,1,0),
+('Idli',50,'Breakfast','Steamed soft rice and lentil cakes.',1,'Mild','Rice, lentils','',8,1,1),
+('Vada',60,'Breakfast','Crisp fried lentil fritters.',1,'Mild','Lentils, spices','',8,1,0),
+('Upma',70,'Breakfast','Savory semolina with vegetables and seasoning.',1,'Mild','Semolina, vegetables','Wheat',10,1,0),
+('Pongal',80,'Breakfast','Soft rice and lentils seasoned with pepper and ghee.',1,'Mild','Rice, lentils, ghee','Milk',10,1,0),
+('Bisi Bele Bath',110,'Breakfast','Karnataka rice and lentil dish with vegetables and spices.',1,'Medium','Rice, lentils, vegetables','',12,1,1),
+('Paneer Butter Masala',220,'Curries','Paneer cubes in a rich tomato and butter gravy.',2,'Mild','Paneer, tomato, butter','Milk',20,1,1),
+('Palak Paneer',210,'Curries','Paneer in seasoned spinach gravy.',2,'Mild','Spinach, paneer','Milk',18,1,0),
+('Dal Makhani',180,'Curries','Slow-cooked black lentils with creamy seasoning.',2,'Mild','Lentils, cream','Milk',18,1,0),
+('Butter Naan',45,'Breads','Soft tandoor bread brushed with butter.',1,'Mild','Wheat, butter','Wheat, milk',7,1,0),
+('Garlic Naan',55,'Breads','Tandoor bread with garlic.',1,'Mild','Wheat, garlic','Wheat',7,1,0),
+('Tandoori Roti',30,'Breads','Whole wheat flatbread.',1,'Mild','Wheat','Wheat',7,1,0),
+('Veg Biryani',190,'Rice','Fragrant spiced rice with mixed vegetables.',1,'Medium','Rice, vegetables, spices','',20,1,0),
+('Chicken Biryani',250,'Rice','Fragrant layered rice with spiced chicken.',1,'Medium','Rice, chicken, spices','',25,0,1),
+('Butter Chicken',280,'Curries','Chicken in creamy tomato and butter gravy.',2,'Mild','Chicken, tomato, butter','Milk',25,0,1),
+('Chicken Tikka Masala',270,'Curries','Grilled chicken in a spiced tomato gravy.',2,'Medium','Chicken, tomato, yogurt','Milk',25,0,0),
+('Filter Coffee',50,'Drinks','South Indian filter coffee with milk.',1,'None','Coffee, milk','Milk',5,1,1),
+('Masala Chai',30,'Drinks','Milk tea brewed with spices.',1,'None','Tea, milk, spices','Milk',5,1,0),
+('Gulab Jamun',60,'Desserts','Soft milk-based sweets soaked in syrup.',1,'None','Milk solids, sugar, flour','Milk, wheat',5,1,0),
+('Rasmalai',80,'Desserts','Soft cheese patties in sweetened milk.',1,'None','Milk, sugar','Milk',5,1,0),
+('Mango Lassi',90,'Drinks','Chilled mango and yogurt beverage.',1,'None','Mango, yogurt','Milk',5,1,0),
+]
