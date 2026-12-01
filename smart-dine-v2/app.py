@@ -265,7 +265,16 @@ def chat(sid:str,r:Chat):
     context=json.dumps({'party':s['party'],'menu':ms,'orders':orders,'cart':[l.dict() for l in r.cart]},ensure_ascii=False)
     messages=[{'role':'system','content':system+'\nRestaurant context: '+context}]+[{'role':h['role'],'content':str(h.get('content',''))[:1200]} for h in r.history if h.get('role') in ('user','assistant')]+[{'role':'user','content':r.message}]
     data=json.dumps({'model':os.getenv('GROQ_MODEL','llama-3.3-70b-versatile'),'messages':messages,'temperature':0.2,'response_format':{'type':'json_object'},'max_tokens':650}).encode()
-    req=urllib.request.Request('https://api.groq.com/openai/v1/chat/completions',data=data,headers={'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+    req = urllib.request.Request(
+        'https://api.groq.com/openai/v1/chat/completions',
+        data=data,
+        headers={
+            'Authorization': 'Bearer ' + key,
+            'Content-Type': 'application/json',
+            'User-Agent': 'SmartDine/2.0',
+            'Accept': 'application/json'
+        }
+    )
     try:
         with urllib.request.urlopen(req,timeout=12) as resp: result=json.load(resp)
         result=json.loads(result['choices'][0]['message']['content']); reply=str(result['reply'])[:3000]; valid={m['id'] for m in ms if m['available']}; items=[]
