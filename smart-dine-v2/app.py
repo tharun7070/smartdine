@@ -273,11 +273,6 @@ def chat(sid:str,r:Chat):
             l=Line(**x)
             if l.menu_id in valid: items.append(l.dict())
         return {'reply':reply,'items':items,'mode':'Groq AI'}
-      except urllib.error.HTTPError as e:
-        error_body = e.read().decode("utf-8", errors="replace")
-        print(f"GROQ HTTP ERROR {e.code}: {error_body}", flush=True)
-        return {**fallback, 'mode': 'Local assistant (AI provider unavailable)'}
-
     except Exception as e:
         print(f"GROQ ERROR: {type(e).__name__}: {e}", flush=True)
         return {**fallback, 'mode': 'Local assistant (AI provider unavailable)'}
